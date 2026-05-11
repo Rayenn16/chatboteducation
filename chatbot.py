@@ -99,7 +99,7 @@ st.markdown("""
     """, unsafe_allow_html=True)
 
 # --- KONFIGURASI API ---
-apiKey = "AIzaSyBf9AlMGGGX7sVFVkAUAWtgDCoIMhcncMw" 
+apiKey = "apiKey" 
 MODEL_NAME = "gemini-2.5-flash"
 
 # --- INITIALIZATION ---
